@@ -7,6 +7,9 @@ A clean, professional, Netflix-inspired movie explorer built with **React + Vite
 ![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
 ![Context API](https://img.shields.io/badge/State-Context%20API-EF4444)
 
+## Deployed Link:
+- [https://cine-pulse-extended-ulc2.vercel.app/]
+
 ---
 
 ## 📖 Table of Contents
