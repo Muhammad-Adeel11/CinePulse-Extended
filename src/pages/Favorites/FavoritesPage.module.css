@@ -1,0 +1,20 @@
+.main {
+  padding: var(--space-xl) var(--space-md);
+  min-height: 60vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.title {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--fs-small);
+}
